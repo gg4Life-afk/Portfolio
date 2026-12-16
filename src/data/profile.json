@@ -3,7 +3,7 @@
   "headline": "Mechanical Engineering Student at SP | Aspiring Robotics Engineer | Combining Python/C++ & Mechanical Design to Build Smart, High- Efficiency Automation Solutions",
   "location": "Singapore, Singapore",
   "avatar": "/assets/images/profile/avatar.jpg",
-  "about": "Hi there! I’m Yan Ging Git (most people call me GG). I am an aspiring robotics engineer currently studying for my Diploma in Mechanical Engineering at Singapore Polytechnic. Ever since I was young, I’ve loved taking ideas out of my head and building them with my hands. For me, there is nothing more exciting than watching a digital design come to life as a working physical machine. I have a strong passion for 3D modelling and 2D AutoCAD, bridging the gap between computer design and real-world mechanical building. What makes me different? I believe real engineering is about learning from mistakes. On my blog (ginggit4life.blogspot.com), I share the complete story behind my projects — not just the final working robots, but all the failed attempts, broken parts, and late-night problem-solving in between. It shows how I think, adapt, and keep going when things get tough. Key AchievementsTeam Leader & Robot Engineer | World Robot Olympiad (WRO) 2025 (National Finalist)Team Leader | RoboCup 2024 Singapore Open️ What I Bring to the TableDesign & Drafting: 3D Modeling, 2D AutoCAD, Mechanical BlueprintingRobotics & Hands-on Work: Robot Fabrication, Rapid Prototyping, Hardware TroubleshootingPeople Skills: Team Leadership, Mentoring Teammates, Clear Communication I am always looking to connect with people who are passionate about robotics, automation, and open-source learning. Feel free to reach out to chat about new ideas or potential collaborations!",
+  "about": "Hi there! I’m Yan Ging Git (most people call me GG). I am an aspiring robotics engineer currently studying for my Diploma in Mechanical Engineering (Gold with Honors) at Singapore Polytechnic and a member of the Institution of Engineers, Singapore (IES). Ever since I was young, I’ve loved taking ideas out of my head and building them with my hands—watching a digital design come to life as a working physical machine. I have a strong passion for 3D modelling (SolidWorks, Autodesk Inventor) and 2D AutoCAD, bridging the gap between computer design and real-world mechanical fabrication. I believe real engineering is about learning from mistakes: on this portfolio, I share the complete story behind my projects—not just the final working robots, but the failed attempts, broken parts, and iterative problem-solving in between. Key achievements include Team Leader & Robot Engineer at World Robot Olympiad (WRO) 2025 (7th Place Nationally) and Team Leader at RoboCup Singapore Open 2024 (1st Runner-Up).",
   "experience": [
     {
       "title": "Vice President of Robotics Innovation & Technology Enterprise Club",
@@ -20,8 +20,8 @@
       "description": "I was responsible for managing the logistics in the club, working closely with the logistics chairperson. I mainly had to keep up-to-date with the logistics in our inventories and purchasing inventories required for competitions."
     },
     {
-      "title": "Student Worker",
-      "org": "Shake Shack",
+      "title": "Part-Time Student Worker",
+      "org": "Shake Shack Orchard Road",
       "period": "February 2025 - Present",
       "location": "Singapore",
       "description": "Provided customer service in a fast-paced environment, handled food preparation and cashier duties, maintained cleanliness and efficiency during peak hours, and worked closely with the team to ensure a positive dining experience for guests."
@@ -37,7 +37,7 @@
   "education": [
     {
       "title": "Singapore Polytechnic",
-      "org": "Diploma of Education, Mechanical Engineering",
+      "org": "Diploma in Mechanical Engineering, Gold with Honors (CGPA: 3.84)",
       "period": "April 2025 - April 2028"
     },
     {
@@ -47,6 +47,13 @@
     }
   ],
   "skills": [
+    "C++",
+    "Python",
+    "SolidWorks",
+    "Autodesk Inventor",
+    "AutoCAD 2D",
+    "Visual Studio",
+    "3D Printing & Rapid Prototyping",
     "Manufacturing Software",
     "Scheduling & Coordination",
     "Social Media Marketing"
