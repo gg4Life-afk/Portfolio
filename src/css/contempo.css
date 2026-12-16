@@ -165,15 +165,16 @@ img { max-width: 100%; height: auto; }
   gap: 28px; margin-bottom: 1.5em;
 }
 .about-intro { flex: 1 1 auto; min-width: 0; }
+.about-intro .post-title { margin-bottom: 14px; }
 .about-intro p { margin: 0 0 .5em; }
 .about-intro p:last-child { margin-bottom: 0; }
 .about-name { color: var(--title); font-size: 1.1em; }
 .about-location { color: var(--meta); font-weight: 400; font-size: .9em; }
 .about-headline { color: var(--text); line-height: 1.5; }
-.single .post-body .about-avatar {
-  flex: none; width: 128px; height: 128px; margin: 0;
+.about-header .about-avatar {
+  flex: 0 0 auto; flex-shrink: 0; width: 128px; height: 128px; margin: 0;
   border-radius: 50%; object-fit: cover;
-  border: 4px solid var(--link); box-shadow: 0 4px 12px rgba(45, 73, 159, .18);
+  border: 4px solid #3f51b5; box-shadow: 0 2px 8px rgba(0, 0, 0, .15);
 }
 
 /* ---------- footer ---------- */
