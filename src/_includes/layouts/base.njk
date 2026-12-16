@@ -15,10 +15,12 @@
 <body class="{{ bodyClass or 'feed-view' }}">
   <a class="skip-navigation" href="#main">Skip to main content</a>
 
+  {% if not hero.placeholder %}
   <div class="bg-photo-container" aria-hidden="true">
     <div class="bg-photo"></div>
     <div class="bg-photo-overlay"></div>
   </div>
+  {% endif %}
 
   {% include "partials/sidebar.njk" %}
   <div class="sidebar-scrim" data-sidebar-close></div>

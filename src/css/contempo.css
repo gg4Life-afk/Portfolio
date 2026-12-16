@@ -1,6 +1,6 @@
 /* Contempo (Blogger) layout recreated with plain CSS. Values come from tokens.css. */
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; background-color: var(--page-fallback); }
 body {
   margin: 0;
   min-height: 100vh;
@@ -8,6 +8,17 @@ body {
   color: var(--text);
   font: var(--body-font);
   position: relative;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-image: linear-gradient(var(--page-bg-overlay), var(--page-bg-overlay)), url("../assets/images/bg/background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  pointer-events: none;
 }
 a { color: var(--link); text-decoration: none; }
 a:hover { text-decoration: underline; }

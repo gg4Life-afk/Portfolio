@@ -2,7 +2,9 @@
    (https://ginggit4life.blogspot.com/). Re-verify against source-data/blogger-theme/*.xml. */
 :root {
   /* colors */
-  --page-bg: #4365d0;
+  --page-bg: transparent;
+  --page-fallback: #060919;
+  --page-bg-overlay: rgba(0, 0, 0, .35);
   --hero-bg: #06004c;
   --hero-overlay: rgba(0, 0, 0, .26);
   --card-bg: #ebf0fd;
