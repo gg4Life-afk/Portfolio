@@ -14,6 +14,7 @@ const categoryOf = (item) => overrides[item.data.id]?.category ?? item.data.cate
 export default function (eleventyConfig) {
   eleventyConfig.addPlugin(HtmlBasePlugin);
   eleventyConfig.addGlobalData("buildYear", new Date().getFullYear());
+  eleventyConfig.addGlobalData("isProd", process.env.GITHUB_ACTIONS === "true" || process.env.NODE_ENV === "production");
   eleventyConfig.addWatchTarget("assets/images/header/");
 
   eleventyConfig.addPassthroughCopy({ assets: "assets" });

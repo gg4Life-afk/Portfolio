@@ -59,5 +59,8 @@
   </div>
 
   <script src="/js/sidebar.js" defer></script>
+  {% if isProd %}
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3eb4a367cae94aa384ddbd841a885a01"}'></script><!-- End Cloudflare Web Analytics -->
+  {% endif %}
 </body>
 </html>
