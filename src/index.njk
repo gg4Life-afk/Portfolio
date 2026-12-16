@@ -1,0 +1,13 @@
+---
+layout: layouts/base.njk
+---
+{%- set featuredItem = null -%}{%- for i in collections.everything %}{% if i.data.featured and not featuredItem %}{% set featuredItem = i %}{% endif %}{% endfor -%}
+{%- set about = featuredItem or { title: "About Me", category: "featured", hideDate: true, excerpt: profile.about, thumbnail: "/assets/images/placeholder-wide.svg", url: "/about/" } -%}
+{% set card = about %}{% set featured = true %}
+<div class="widget FeaturedPost">{% include "partials/card.njk" %}</div>
+{% set featured = false %}
+<h2 class="feed-heading">Latest</h2>
+{%- set items = collections.everything | rejectFeatured | limit(6) -%}
+{%- set fallback = [placeholders.achievements[0], placeholders.projects[0], placeholders.achievements[1], placeholders.projects[1], placeholders.achievements[2], placeholders.projects[2]] -%}
+{% set showNotice = false %}{% include "partials/feed.njk" %}
+{% if not collections.everything.length %}<div class="post-filter-message preview-note"><div>Layout preview — placeholder cards are shown until content is imported.</div></div>{% endif %}

@@ -1,0 +1,9 @@
+---
+layout: layouts/base.njk
+title: Projects
+permalink: /projects/
+---
+<h2 class="feed-heading">Projects</h2>
+{%- set items = collections.projects -%}
+{%- set fallback = placeholders.projects -%}
+{% include "partials/feed.njk" %}

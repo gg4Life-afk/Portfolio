@@ -1,0 +1,22 @@
+---
+layout: layouts/base.njk
+bodyClass: item-view
+---
+<article class="post-outer-container single">
+  <div class="post-outer">
+    <h1 class="post-title entry-title">{{ title }}</h1>
+    {% if not hideDate and not featured and not undated %}
+    <div class="post-header">
+      <span class="byline post-timestamp"><time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time></span>
+      <span class="byline post-kind">{{ {"project":"Project","achievement":"Achievement","featured":"About"}[category] or category }}</span>
+    </div>
+    {% endif %}
+    <div class="post-body entry-content">
+      {{ content | safe }}
+    </div>
+    <div class="post-footer">
+      {% if tags and tags.length %}<span class="byline post-labels">{% for t in tags %}<span class="label-chip">{{ t }}</span>{% endfor %}</span>{% endif %}
+      {% if sourceUrl %}<span class="byline"><a href="{{ sourceUrl }}" rel="noopener">Originally posted here</a></span>{% endif %}
+    </div>
+  </div>
+</article>

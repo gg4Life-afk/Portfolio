@@ -1,0 +1,5 @@
+{
+  "layout": "layouts/item.njk",
+  "category": "featured",
+  "permalink": "/about-me/"
+}

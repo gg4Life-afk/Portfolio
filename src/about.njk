@@ -1,0 +1,24 @@
+---
+layout: layouts/base.njk
+title: About Me
+bodyClass: item-view
+permalink: /about/
+---
+<article class="post-outer-container single">
+  <div class="post-outer">
+    <h1 class="post-title">About Me</h1>
+    <div class="post-body">
+      <img class="about-avatar" src="{{ profile.avatar }}" width="120" height="120" alt="{{ profile.name }}">
+      <p><strong>{{ profile.name }}</strong> · {{ profile.headline }} · {{ profile.location }}</p>
+      <p>{{ profile.about }}</p>
+      {% for section in [["Experience", profile.experience], ["Education", profile.education], ["Honors & Awards", profile.honors], ["Certifications", profile.certifications]] %}
+      {% if section[1] and section[1].length %}
+      <h2>{{ section[0] }}</h2>
+      <ul>{% for e in section[1] %}<li><strong>{{ e.title }}</strong>{% if e.org %} — {{ e.org }}{% endif %}{% if e.period %} <span class="byline">{{ e.period }}</span>{% endif %}</li>{% endfor %}</ul>
+      {% endif %}
+      {% endfor %}
+      <h2>Skills</h2>
+      {% if profile.skills.length %}<p class="post-labels byline">{% for s in profile.skills %}<a>{{ s }}</a>{% endfor %}</p>{% else %}<p class="byline">Placeholder — filled from LinkedIn on import.</p>{% endif %}
+    </div>
+  </div>
+</article>

@@ -1,0 +1,73 @@
+{
+  "name": "Yan Ging Git",
+  "headline": "Mechanical Engineering Student at SP | Aspiring Robotics Engineer | Combining Python/C++ & Mechanical Design to Build Smart, High- Efficiency Automation Solutions",
+  "location": "Singapore, Singapore",
+  "avatar": "/assets/images/profile/avatar.jpg",
+  "about": "Hi there! I’m Yan Ging Git (most people call me GG). I am an aspiring robotics engineer currently studying for my Diploma in Mechanical Engineering at Singapore Polytechnic. Ever since I was young, I’ve loved taking ideas out of my head and building them with my hands. For me, there is nothing more exciting than watching a digital design come to life as a working physical machine. I have a strong passion for 3D modelling and 2D AutoCAD, bridging the gap between computer design and real-world mechanical building. What makes me different? I believe real engineering is about learning from mistakes. On my blog (ginggit4life.blogspot.com), I share the complete story behind my projects — not just the final working robots, but all the failed attempts, broken parts, and late-night problem-solving in between. It shows how I think, adapt, and keep going when things get tough. Key AchievementsTeam Leader & Robot Engineer | World Robot Olympiad (WRO) 2025 (National Finalist)Team Leader | RoboCup 2024 Singapore Open️ What I Bring to the TableDesign & Drafting: 3D Modeling, 2D AutoCAD, Mechanical BlueprintingRobotics & Hands-on Work: Robot Fabrication, Rapid Prototyping, Hardware TroubleshootingPeople Skills: Team Leadership, Mentoring Teammates, Clear Communication I am always looking to connect with people who are passionate about robotics, automation, and open-source learning. Feel free to reach out to chat about new ideas or potential collaborations!",
+  "experience": [
+    {
+      "title": "Vice President of Robotics Innovation & Technology Enterprise Club",
+      "org": "Singapore Polytechnic",
+      "period": "March 2026 - Present",
+      "location": "Singapore, Singapore",
+      "description": "Vice-President (Promoted from Subcommittee Member) | SP-RITE (SP Robotics Club) Progressed from a hands-on subcommittee member to the Executive Committee (EXCO), ultimately stepping up as Acting President during Semester 2 to maintain operational continuity while executive leadership was on internship. Leveraging a non-robotics background and grassroots experience, I focused on lowering barriers to entry while building an inclusive community. Strategic Governance & Club Operations: Executive Governance: Partnered with the President and EXCO to formulate club policies, manage institutional guidelines, and drive simple-majority voting procedures for critical club decisions. Project & Budget Oversight: Vetted proposals and approved technical projects, managing logistics and resources to ensure the successful execution of club activities. Key Initiatives & Competitions: Competitive Excellence: Managed logistics, resources, and team coordination for prestigious national and international robotics arenas, including the World Robot Olympiad RoboMission (WRO RM), the WRO Friendship Invitational (WRO FI), and the GNSS Innovation Quest (GNSS GIQ). Skill Development: Spearheaded technical growth by organising specialised workshops in C++, Arduino, and Raspberry Pi, enabling members of all experience levels to develop practical engineering skills."
+    },
+    {
+      "title": "Subcommittee Member of Robotics Innovation & Technology Enterprise",
+      "org": "Singapore Polytechnic",
+      "period": "March 2025 - March 2026",
+      "location": "Singapore, Singapore",
+      "description": "I was responsible for managing the logistics in the club, working closely with the logistics chairperson. I mainly had to keep up-to-date with the logistics in our inventories and purchasing inventories required for competitions."
+    },
+    {
+      "title": "Student Worker",
+      "org": "Shake Shack",
+      "period": "February 2025 - Present",
+      "location": "Singapore",
+      "description": "Provided customer service in a fast-paced environment, handled food preparation and cashier duties, maintained cleanliness and efficiency during peak hours, and worked closely with the team to ensure a positive dining experience for guests."
+    },
+    {
+      "title": "Grocery Clerk",
+      "org": "FairPrice Group",
+      "period": "December 2024 - January 2025",
+      "location": "Singapore, Singapore",
+      "description": "- Replenished shelves - Answered customer queries - Assisted at the mandarin oranges booth during the festive period"
+    }
+  ],
+  "education": [
+    {
+      "title": "Singapore Polytechnic",
+      "org": "Diploma of Education, Mechanical Engineering",
+      "period": "April 2025 - April 2028"
+    },
+    {
+      "title": "Pei Hwa Secondary School",
+      "org": "",
+      "period": "January 2021 - December 2024"
+    }
+  ],
+  "skills": [
+    "Manufacturing Software",
+    "Scheduling & Coordination",
+    "Social Media Marketing"
+  ],
+  "languages": [
+    "English (Professional Working)",
+    "Chinese (Professional Working)"
+  ],
+  "honors": [],
+  "certifications": [
+    {
+      "title": "Rock Your LinkedIn Profile"
+    },
+    {
+      "title": "AutoCAD 2026 Essential Training"
+    },
+    {
+      "title": "Word Essential Training (Microsoft 365) (2023)"
+    },
+    {
+      "title": "AI for Essential Digital Skills [AI4EDS]"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+---
+layout: layouts/base.njk
+title: Achievements
+permalink: /achievements/
+---
+<h2 class="feed-heading">Achievements</h2>
+{%- set items = collections.achievements -%}
+{%- set fallback = placeholders.achievements -%}
+{% include "partials/feed.njk" %}

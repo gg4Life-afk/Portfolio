@@ -1,0 +1,35 @@
+{
+  "title": "Ging Git's Story",
+  "description": "I am a man that loves robotics, enough said.=)",
+  "author": "Ging Git",
+  "sidebarBio": "Hi! I’m Yan Ging Git, 17 in 2025. My friends call me GG. I love robotics and dream of becoming an engineer. For now, I tinker with Lego and coding to fuel my passion.",
+  "url": "https://ginggit4life.blogspot.com/",
+  "nav": [
+    {
+      "label": "Home",
+      "url": "/"
+    },
+    {
+      "label": "About Me",
+      "url": "/about/"
+    },
+    {
+      "label": "Projects",
+      "url": "/projects/"
+    },
+    {
+      "label": "Achievements",
+      "url": "/achievements/"
+    }
+  ],
+  "socials": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/yan-ging-git/"
+    },
+    {
+      "label": "Old Blogger site",
+      "url": "https://ginggit4life.blogspot.com/"
+    }
+  ]
+}

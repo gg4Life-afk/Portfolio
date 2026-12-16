@@ -1,0 +1,15 @@
+{
+  "name": "ginggit-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ging Git's portfolio — projects, achievements and blog posts (Eleventy, GitHub Pages).",
+  "scripts": {
+    "start": "eleventy --serve --port 8080",
+    "build": "eleventy",
+    "import": "node scripts/import.mjs"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "3.1"
+  }
+}

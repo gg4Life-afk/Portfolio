@@ -1,0 +1,47 @@
+{#- Contempo sidebar: profile, archive, labels. Fixed 284px; open at ≥1440px, slide-out below. -#}
+{%- set sidebarItems = collections.everything if collections.everything.length else (placeholders.projects.concat(placeholders.achievements)) -%}
+{%- set chevron -%}<svg class="svg-icon-24 chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.59 8.59 12 13.17 7.41 8.59 6 10l6 6 6-6z"/></svg>{%- endset -%}
+<aside class="sidebar-container sidebar-invisible" id="sidebar" aria-label="Sidebar">
+  <div class="navigation">
+    <button class="svg-icon-24-button sidebar-back" type="button" aria-label="Close menu" data-sidebar-close>
+      <svg class="svg-icon-24" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+    </button>
+  </div>
+
+  <div class="sidebar_top_wrapper">
+    <div class="sidebar_top">
+      <div class="widget Profile">
+        <div class="individual">
+          <a href="/about/"><img class="profile-img" src="{{ profile.avatar }}" width="120" height="120" alt="{{ profile.name }}"></a>
+          <a class="profile-link profile-name" href="/about/">{{ profile.name }}</a>
+          <div class="profile-textblock">{{ site.sidebarBio or profile.headline }}</div>
+          <a class="profile-link visit-profile" href="/about/">Visit profile</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sidebar_bottom">
+    <details class="widget BlogArchive collapsible">
+      <summary><h3 class="title">Archive</h3>{{ chevron | safe }}</summary>
+      <ul>
+        {% for m in sidebarItems | monthCounts %}
+        <li><span class="archive-entry"><span>{{ m[0] }}</span><span class="post-count">{{ m[1] }}</span></span></li>
+        {% endfor %}
+      </ul>
+    </details>
+    <details class="widget Label collapsible">
+      <summary><h3 class="title">Labels</h3>{{ chevron | safe }}</summary>
+      <ul>
+        {% for t in sidebarItems | tagCounts %}
+        <li><span class="label-chip">{{ t[0] }}<span class="label-count">{{ t[1] }}</span></span></li>
+        {% endfor %}
+      </ul>
+    </details>
+    <div class="widget LinkList">
+      <ul>
+        {% for s in site.socials %}<li><a href="{{ s.url }}" rel="noopener">{{ s.label }}</a></li>{% endfor %}
+      </ul>
+    </div>
+  </div>
+</aside>

@@ -1,0 +1,46 @@
+/* Design tokens extracted from Blogger "Contempo" theme, variant indie_baby_blue
+   (https://ginggit4life.blogspot.com/). Re-verify against source-data/blogger-theme/*.xml. */
+:root {
+  /* colors */
+  --page-bg: #4365d0;
+  --hero-bg: #06004c;
+  --hero-overlay: rgba(0, 0, 0, .26);
+  --card-bg: #ebf0fd;
+  --card-bg-clear: rgba(235, 240, 253, 0);
+  --text: #757575;
+  --title: #000000;
+  --link: #2d499f;
+  --meta: rgba(0, 0, 0, .537);
+  --icon: #545454;
+  --header-text: #ffffff;
+  --tab: #afb0b3;
+  --tab-active: #ffffff;
+  --divider: 1px dashed #c5c5c5;
+  --chip-bg: rgba(45, 73, 159, .05);
+  --button-hover: rgba(45, 73, 159, .12);
+  --sidebar-shadow: 1px 1px 3px rgba(0, 0, 0, .1);
+
+  /* type */
+  --font-display: "Damion", cursive;
+  --font-body: "Roboto", sans-serif;
+  --body-font: normal bold 18px/1.6em var(--font-body);
+  --blog-title-size: 62px;
+  --post-title-size: 36px;
+  --tab-font: 700 15px/21.6px var(--font-body);
+
+  /* layout */
+  --content-max: 922px;
+  --sidebar-w: 284px;
+  --hero-h: 480px;
+  --card-pad: 30px 40px;
+  --card-gap: 16px;
+  --thumb: 128px;
+}
+
+@media (max-width: 800px) {
+  :root {
+    --blog-title-size: 33.067px;
+    --post-title-size: 20px;
+    --card-pad: 16px;
+  }
+}

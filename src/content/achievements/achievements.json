@@ -1,0 +1,5 @@
+{
+  "layout": "layouts/item.njk",
+  "category": "achievement",
+  "permalink": "/achievements/{{ page.fileSlug | slugify }}/"
+}

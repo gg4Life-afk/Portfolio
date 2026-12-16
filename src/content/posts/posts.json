@@ -1,0 +1,5 @@
+{
+  "layout": "layouts/item.njk",
+  "category": "post",
+  "permalink": "/blog/{{ page.fileSlug | slugify }}/"
+}

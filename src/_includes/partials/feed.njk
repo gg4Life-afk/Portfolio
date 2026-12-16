@@ -1,0 +1,6 @@
+{#- Renders a list of cards. Expects `items` (real) and `fallback` (placeholders). -#}
+{%- set list = items if items.length else fallback -%}
+<div class="Blog"><div class="blog-posts">
+{% for card in list %}{% include "partials/card.njk" %}{% endfor %}
+</div></div>
+{% if not items.length and showNotice != false %}<div class="post-filter-message preview-note"><div>Layout preview — placeholder cards are shown until content is imported.</div></div>{% endif %}

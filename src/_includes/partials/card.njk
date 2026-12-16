@@ -1,0 +1,32 @@
+{#- Contempo post card. Accepts either an Eleventy collection item (`card.data`) or a plain placeholder object. -#}
+{%- set d = card.data if card.data else card -%}
+{%- set href = card.url -%}
+{%- set summary = d.excerpt or (card.templateContent | excerpt(400)) -%}
+<article class="post-outer-container{% if featured %} FeaturedPost{% endif %}{% if d.placeholder %} is-placeholder{% endif %}">
+  <div class="post-outer">
+    <header class="post-title-row">
+      <h3 class="post-title entry-title"><a href="{{ href }}">{{ d.title }}</a></h3>
+    </header>
+    {% if not d.hideDate and not d.featured and not d.undated %}
+    <div class="post-header">
+      <span class="byline post-timestamp"><time datetime="{{ (card.date or d.date) | isoDate }}">{{ (card.date or d.date) | readableDate }}</time></span>
+    </div>
+    {% endif %}
+    <div class="post-body">
+      <div class="snippet-container post-snippet">
+        {% if d.thumbnail %}
+        <a class="snippet-thumbnail" href="{{ href }}"><img src="{{ d.thumbnail }}" alt="" loading="lazy"></a>
+        {% endif %}
+        <div class="snippet-item">{{ summary }}</div>
+        <div class="snippet-fade"></div>
+      </div>
+    </div>
+    <footer class="post-bottom">
+      <div class="post-footer">
+        {#- Contempo feed cards show a comment link here; we show the section instead (labels live on the item page). -#}
+        <a class="byline post-section" href="{{ href }}">{{ {"project":"Project","achievement":"Achievement","featured":"About"}[d.category] or "About" }}</a>
+      </div>
+      <div class="jump-link"><a class="flat-button" href="{{ href }}">Read more</a></div>
+    </footer>
+  </div>
+</article>

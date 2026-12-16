@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title %}{{ title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ description or site.description }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Damion&family=Roboto:ital,wght@0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/contempo.css">
+  <style>.bg-photo{background-image:url("{{ hero.src | url }}")}</style>
+</head>
+<body class="{{ bodyClass or 'feed-view' }}">
+  <a class="skip-navigation" href="#main">Skip to main content</a>
+
+  <div class="bg-photo-container" aria-hidden="true">
+    <div class="bg-photo"></div>
+    <div class="bg-photo-overlay"></div>
+  </div>
+
+  {% include "partials/sidebar.njk" %}
+  <div class="sidebar-scrim" data-sidebar-close></div>
+
+  <div class="page_body">
+    <div class="centered">
+      <header class="centered-top">
+        <div class="centered-top-firstline">
+          <button class="hamburger-menu svg-icon-24-button" type="button" aria-label="Open menu" aria-controls="sidebar" aria-expanded="false" data-sidebar-open>
+            <svg class="svg-icon-24" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+          </button>
+        </div>
+        <div class="blog-name">
+          <div class="widget Header">
+            <h1><a href="/">{{ site.title }}</a></h1>
+            <p class="description">{{ site.description }}</p>
+          </div>
+          <nav class="widget PageList" aria-label="Site">
+            <ul class="tabs">
+              {% for item in site.nav %}
+              <li{% if item.url == page.url or (item.url != "/" and page.url.startsWith(item.url)) %} class="selected"{% endif %}><a href="{{ item.url }}">{{ item.label }}</a></li>
+              {% endfor %}
+            </ul>
+          </nav>
+        </div>
+      </header>
+
+      <main class="centered-bottom" id="main" tabindex="-1">
+        {{ content | safe }}
+      </main>
+
+      <footer id="footer" class="Attribution">
+        <div class="copyright">© {{ buildYear }} {{ site.author }} · Built with Eleventy, styled after Blogger Contempo</div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="/js/sidebar.js" defer></script>
+</body>
+</html>

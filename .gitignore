@@ -1,0 +1,16 @@
+# Raw exports (Blogger takeout, theme XML, LinkedIn PDF/archive) — never commit
+source-data/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+node_modules/
+_site/
+.import-staging/
